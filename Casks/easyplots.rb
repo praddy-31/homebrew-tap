@@ -1,6 +1,6 @@
 cask "easyplots" do
-  version "0.1.0"
-  sha256 "a0984790b0c6e0a2e58dee1fd1b65ff8835696dc46b5a9c71a2bb7e2908339ec"
+  version "1.0.0"
+  sha256 "075b7b97ad808669fbfae4529ca386604f9bfb565db3143bffec0f598030a200"
 
   url "https://github.com/praddy-31/EasyPlots/releases/download/v#{version}/EasyPlots-#{version}-arm64.dmg"
   name "EasyPlots"
