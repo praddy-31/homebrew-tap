@@ -1,6 +1,6 @@
 cask "palette" do
-  version "1.3.0"
-  sha256 "f626791bfb33b06a5622da8ada593fc03dc3b91d74692fd6c0bb763bcb85ed6f"
+  version "2.0.0"
+  sha256 "5bf18be56f6d50d6619a1a5c73607ff69bd8127a20df65ea8643cc1cd663ac62"
 
   url "https://github.com/praddy-31/Palette/releases/download/v#{version}/Palette-#{version}-arm64.dmg"
   name "Palette"
