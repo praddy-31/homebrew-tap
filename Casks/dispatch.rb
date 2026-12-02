@@ -1,6 +1,6 @@
 cask "dispatch" do
-  version "1.0.0"
-  sha256 "54a1eb2f989d0104d4796480f9736809ba6cbb3852278e2c7af226355d963d80"
+  version "2.0.0"
+  sha256 "6a505a4992e48f7287552dbe58b5839c363f4b6200c44a7d2be5e77d035c0919"
 
   url "https://github.com/praddy-31/dispatch/releases/download/v#{version}/Dispatch-#{version}-arm64.dmg"
   name "Dispatch"
